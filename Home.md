@@ -10,7 +10,7 @@ Documento de Arquitetura de Software
 ***
 Plano de Desenvolvimento de Software
 ***
-Plano de Gerência e Configuração
+Plano de Gerenciamento de Configuração
 ***
 Regras de Negócio
 ***
